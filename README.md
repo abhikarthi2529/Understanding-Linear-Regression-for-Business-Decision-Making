@@ -1,0 +1,1 @@
+Please read the linearRegression.ipynb file to see how we can use linear regression to make business decisions and help investors understand the current state of the business so they can make informed decisions.
